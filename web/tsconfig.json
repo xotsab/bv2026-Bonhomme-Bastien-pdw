@@ -1,6 +1,7 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
@@ -14,13 +15,16 @@
     "paths": {
       "@root/*": ["./src/app/root/*"],
       "@core/*": ["./src/app/core/*"],
-      "@auth/*": ["./src/app/core/feature/auth/*"]
+      "@auth/*": ["./src/app/core/feature/auth/*"],
+      "@api/*": ["./src/app/core/api/*"],
+      "@env": ["./src/environments/environment"]
     }
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
-    "strictInputAccessModifiers": true
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
   },
   "files": [],
   "references": [

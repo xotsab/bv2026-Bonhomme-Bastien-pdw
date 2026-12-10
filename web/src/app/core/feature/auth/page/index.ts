@@ -1,2 +1,2 @@
-export * from './sign-in-page/sign-in-page';
-export * from './sign-up-page/sign-up-page';
+export * from './login-page/login-page';
+export * from './register-page/register-page';

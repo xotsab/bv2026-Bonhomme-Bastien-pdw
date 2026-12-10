@@ -1,14 +1,16 @@
 import { Routes } from '@angular/router';
 
+import { AppNode } from '@core/data';
+
 export const routes: Routes = [
   {
-    path: 'auth',
-    loadChildren: () => import('@core/feature/auth/auth.routes').then((r) => r.authRoutes),
+    path: AppNode.AUTH,
+    loadChildren: () => import('@auth/auth.routes').then((route) => route.authRoutes),
   },
   {
-    path: '',
-    loadChildren: () =>
-      import('@core/feature/dashboard/dashboard.routes').then((r) => r.dashboardRoutes),
+    path: AppNode.DEFAULT,
+    title: 'Accueil — HOOS',
+    loadComponent: () => import('./page').then((page) => page.SessionPage),
   },
-  { path: '**', redirectTo: '' },
+  { path: '**', redirectTo: AppNode.DEFAULT },
 ];

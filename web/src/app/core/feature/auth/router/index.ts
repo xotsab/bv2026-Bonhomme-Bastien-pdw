@@ -1,1 +1,1 @@
-export * from './auth-router/auth-router';
+export * from './auth-layout/auth-layout';
